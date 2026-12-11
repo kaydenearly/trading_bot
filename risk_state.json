@@ -2,9 +2,9 @@
   "peak_equity": 32102.99630999904,
   "day_start_equity": 32102.99630999904,
   "day_start_date": "2026-12-11",
-  "week_start_equity": 30083.12875722774,
-  "week_start_date": "2026-12-04T16:52:30.695452+00:00",
-  "consecutive_losses": 1,
+  "week_start_equity": 32077.015820561068,
+  "week_start_date": "2026-12-11T20:42:20.558424+00:00",
+  "consecutive_losses": 2,
   "cooldown_remaining": 0,
   "shutdown": false,
   "shutdown_reason": ""
