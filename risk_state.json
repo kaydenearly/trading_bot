@@ -4,7 +4,7 @@
   "day_start_date": "2026-12-21",
   "week_start_equity": 32024.29182436265,
   "week_start_date": "2026-12-19T04:55:17.051713+00:00",
-  "consecutive_losses": 1,
+  "consecutive_losses": 2,
   "cooldown_remaining": 0,
   "shutdown": false,
   "shutdown_reason": ""
